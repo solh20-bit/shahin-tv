@@ -21,7 +21,21 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch today's matches & merge custom links
+      - name: Sync updater script from bundle
+        run: |
+          python3 - << 'PYEOF'
+          import base64, io, pathlib, zipfile
+          bundle = pathlib.Path("shahin_tv_bundle.txt")
+          if bundle.exists():
+              raw = base64.b64decode(bundle.read_text(encoding="ascii").strip())
+              with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
+                  if "scripts/update_matches.py" in zf.namelist():
+                      pathlib.Path("scripts").mkdir(exist_ok=True)
+                      pathlib.Path("scripts/update_matches.py").write_bytes(zf.read("scripts/update_matches.py"))
+                      print("Synced scripts/update_matches.py from bundle.")
+          PYEOF
+
+      - name: Fetch today's matches & attach official channels
         run: python3 scripts/update_matches.py
 
       - name: Commit updated matches.json if changed
