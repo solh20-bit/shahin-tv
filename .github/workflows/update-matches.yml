@@ -1,0 +1,37 @@
+name: Auto Update Matches Schedule
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-matches:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch today's matches & merge custom links
+        run: python3 scripts/update_matches.py
+
+      - name: Commit updated matches.json if changed
+        run: |
+          git config user.name "shahin-tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if ! git diff --quiet matches.json; then
+            git add matches.json
+            git commit -m "chore: auto-update daily matches schedule [skip ci]"
+            git push
+          else
+            echo "No schedule changes detected."
+          fi
