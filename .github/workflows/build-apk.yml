@@ -13,11 +13,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Unpack ShahinTV ZIP if present
+      - name: Unpack ShahinTV bundle if present
         run: |
           python3 - << 'PYEOF'
-          import pathlib, zipfile
+          import base64, pathlib, zipfile
+          bundle = pathlib.Path("shahin_tv_bundle.txt")
           zpath = pathlib.Path("ShahinTV-Android-Project.zip")
+          if bundle.exists() and not zpath.exists():
+              zpath.write_bytes(base64.b64decode(bundle.read_text(encoding="ascii").strip()))
+              print("Decoded shahin_tv_bundle.txt -> ShahinTV-Android-Project.zip")
           if zpath.exists():
               with zipfile.ZipFile(zpath, "r") as zf:
                   for info in zf.infolist():
