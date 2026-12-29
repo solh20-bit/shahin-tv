@@ -5,6 +5,9 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -54,3 +57,14 @@ jobs:
         with:
           name: ShahinTV-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish APK to GitHub Release (for OTA updater)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION_TAG=$(python3 -c "import json; print('v' + json.load(open('version.json'))['versionName'])")
+          gh release delete "$VERSION_TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$VERSION_TAG" app/build/outputs/apk/debug/app-debug.apk \
+            --title "Shahin TV $VERSION_TAG" \
+            --notes "Automatic OTA release build" \
+            --latest
