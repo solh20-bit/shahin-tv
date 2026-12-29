@@ -1,0 +1,52 @@
+name: Build Shahin TV APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unpack ShahinTV ZIP if present
+        run: |
+          python3 - << 'PYEOF'
+          import pathlib, zipfile
+          zpath = pathlib.Path("ShahinTV-Android-Project.zip")
+          if zpath.exists():
+              with zipfile.ZipFile(zpath, "r") as zf:
+                  for info in zf.infolist():
+                      name = info.filename
+                      if name.startswith(".github/") or name in ("matches.json", "custom_links.json", "version.json"):
+                          if pathlib.Path(name).exists():
+                              continue
+                      zf.extract(info, ".")
+              print("Unpacked ShahinTV-Android-Project.zip successfully.")
+          PYEOF
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build Debug APK
+        run: |
+          set +o pipefail
+          gradle :app:assembleDebug --stacktrace
+
+      - name: Upload ShahinTV APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShahinTV-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
