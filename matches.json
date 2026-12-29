@@ -1,27 +1,65 @@
 {
-  "updated_at_cairo": "2026-12-29 21:45",
+  "updated_at_cairo": "2026-12-29 22:08",
   "matches": [
     {
       "id": "401879190",
       "league": "الدوري الإنجليزي",
       "home_team": "Hull",
       "away_team": "Leeds",
-      "score": "0 - 1",
+      "score": "0 - 2",
       "time_cairo": "21:30",
       "status": "live",
       "channel": "Peacock",
-      "links": []
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
     },
     {
       "id": "401879186",
       "league": "الدوري الإنجليزي",
       "home_team": "Spurs",
       "away_team": "Brighton",
-      "score": "1 - 0",
+      "score": "1 - 1",
       "time_cairo": "21:30",
       "status": "live",
       "channel": "Peacock",
-      "links": []
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
     },
     {
       "id": "401879192",
@@ -32,13 +70,57 @@
       "time_cairo": "22:15",
       "status": "upcoming",
       "channel": "USA Net / Universo",
-      "links": []
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
     }
   ],
   "channels": [
     {
-      "name": "أضف رابط قناتك الرسمية أو قائمتك من الإعدادات",
-      "group": "دليل سريع",
+      "name": "TOD — بث beIN Sports الرسمي",
+      "group": "قنوات رسمية",
+      "type": "official",
+      "url": "https://www.tod.tv/ar/sports"
+    },
+    {
+      "name": "WATCH IT — الدوري المصري",
+      "group": "قنوات رسمية",
+      "type": "official",
+      "url": "https://www.watchit.com"
+    },
+    {
+      "name": "ON Time Sports — الرياضة المصرية",
+      "group": "قنوات رسمية",
+      "type": "official",
+      "url": "https://www.ontimesports.com"
+    },
+    {
+      "name": "Shahid Sports — الدوري السعودي",
+      "group": "قنوات رسمية",
+      "type": "official",
+      "url": "https://shahid.mbc.net/ar/sports"
+    },
+    {
+      "name": "beIN Sports MENA — جدول وبث رسمي",
+      "group": "قنوات رسمية",
+      "type": "official",
+      "url": "https://www.beinsports.com/ar-mena"
+    },
+    {
+      "name": "اختبار المشغل الخفيف (HLS Test)",
+      "group": "بث تجريبي عام",
+      "type": "hls",
       "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     }
   ]
