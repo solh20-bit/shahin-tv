@@ -1,0 +1,34 @@
+{
+  "updated_at_cairo": "2026-12-29 21:25",
+  "matches": [
+    {
+      "id": "demo_1",
+      "league": "الدوري الإنجليزي",
+      "home_team": "ليفربول",
+      "away_team": "أرسنال",
+      "score": "vs",
+      "time_cairo": "22:00",
+      "status": "upcoming",
+      "channel": "القناة الناقلة الرسمية",
+      "links": []
+    },
+    {
+      "id": "demo_2",
+      "league": "الدوري المصري",
+      "home_team": "الأهلي",
+      "away_team": "الزمالك",
+      "score": "vs",
+      "time_cairo": "20:00",
+      "status": "upcoming",
+      "channel": "ON Time Sports",
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "اختبار المشغل الخفيف (HLS Test Stream)",
+      "group": "بث تجريبي عام",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+    }
+  ]
+}
