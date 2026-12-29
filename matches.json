@@ -1,33 +1,44 @@
 {
-  "updated_at_cairo": "2026-12-29 21:25",
+  "updated_at_cairo": "2026-12-29 21:45",
   "matches": [
     {
-      "id": "demo_1",
+      "id": "401879190",
       "league": "الدوري الإنجليزي",
-      "home_team": "ليفربول",
-      "away_team": "أرسنال",
-      "score": "vs",
-      "time_cairo": "22:00",
-      "status": "upcoming",
-      "channel": "القناة الناقلة الرسمية",
+      "home_team": "Hull",
+      "away_team": "Leeds",
+      "score": "0 - 1",
+      "time_cairo": "21:30",
+      "status": "live",
+      "channel": "Peacock",
       "links": []
     },
     {
-      "id": "demo_2",
-      "league": "الدوري المصري",
-      "home_team": "الأهلي",
-      "away_team": "الزمالك",
+      "id": "401879186",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Spurs",
+      "away_team": "Brighton",
+      "score": "1 - 0",
+      "time_cairo": "21:30",
+      "status": "live",
+      "channel": "Peacock",
+      "links": []
+    },
+    {
+      "id": "401879192",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Everton",
+      "away_team": "Man City",
       "score": "vs",
-      "time_cairo": "20:00",
+      "time_cairo": "22:15",
       "status": "upcoming",
-      "channel": "ON Time Sports",
+      "channel": "USA Net / Universo",
       "links": []
     }
   ],
   "channels": [
     {
-      "name": "اختبار المشغل الخفيف (HLS Test Stream)",
-      "group": "بث تجريبي عام",
+      "name": "أضف رابط قناتك الرسمية أو قائمتك من الإعدادات",
+      "group": "دليل سريع",
       "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     }
   ]
