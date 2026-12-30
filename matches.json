@@ -1,207 +1,57 @@
 {
-  "updated_at_cairo": "2026-12-30 21:16",
+  "updated_at_cairo": "2026-12-31 00:24",
   "matches": [
     {
-      "id": "401878730",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Coventry",
-      "away_team": "Brentford",
+      "id": "401900844",
+      "league": "الدوري السعودي",
+      "home_team": "Al Ettifaq",
+      "away_team": "Al Fayha",
       "score": "vs",
-      "time_cairo": "21:30",
+      "time_cairo": "15:10",
       "status": "upcoming",
-      "channel": "Peacock",
+      "channel": "Shahid Sports",
       "links": [
         {
-          "label": "TOD (beIN Sports)",
+          "label": "Shahid Sports",
           "quality": "رسمي",
           "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
+          "url": "https://shahid.mbc.net/ar/sports"
         }
       ]
     },
     {
-      "id": "401879193",
-      "league": "الدوري الإنجليزي",
-      "home_team": "C Palace",
-      "away_team": "Bournemouth",
+      "id": "401900842",
+      "league": "الدوري السعودي",
+      "home_team": "Al Kholood",
+      "away_team": "Al Hazem",
       "score": "vs",
-      "time_cairo": "21:30",
+      "time_cairo": "17:10",
       "status": "upcoming",
-      "channel": "Peacock",
+      "channel": "Shahid Sports",
       "links": [
         {
-          "label": "TOD (beIN Sports)",
+          "label": "Shahid Sports",
           "quality": "رسمي",
           "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
+          "url": "https://shahid.mbc.net/ar/sports"
         }
       ]
     },
     {
-      "id": "401879191",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Fulham",
-      "away_team": "Arsenal",
+      "id": "401900843",
+      "league": "الدوري السعودي",
+      "home_team": "Al Ittihad",
+      "away_team": "Al Taawoun",
       "score": "vs",
-      "time_cairo": "21:30",
+      "time_cairo": "19:00",
       "status": "upcoming",
-      "channel": "Peacock",
+      "channel": "Shahid Sports",
       "links": [
         {
-          "label": "TOD (beIN Sports)",
+          "label": "Shahid Sports",
           "quality": "رسمي",
           "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
-        }
-      ]
-    },
-    {
-      "id": "401879188",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Man Utd",
-      "away_team": "Sunderland",
-      "score": "vs",
-      "time_cairo": "21:30",
-      "status": "upcoming",
-      "channel": "Peacock",
-      "links": [
-        {
-          "label": "TOD (beIN Sports)",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
-        }
-      ]
-    },
-    {
-      "id": "401879187",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Newcastle",
-      "away_team": "Nottm Forest",
-      "score": "vs",
-      "time_cairo": "21:30",
-      "status": "upcoming",
-      "channel": "Peacock",
-      "links": [
-        {
-          "label": "TOD (beIN Sports)",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
-        }
-      ]
-    },
-    {
-      "id": "401879194",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Aston Villa",
-      "away_team": "Liverpool",
-      "score": "vs",
-      "time_cairo": "22:15",
-      "status": "upcoming",
-      "channel": "USA Net / Universo",
-      "links": [
-        {
-          "label": "TOD (beIN Sports)",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        }
-      ]
-    },
-    {
-      "id": "401879189",
-      "league": "الدوري الإنجليزي",
-      "home_team": "Ipswich",
-      "away_team": "Chelsea",
-      "score": "vs",
-      "time_cairo": "22:15",
-      "status": "upcoming",
-      "channel": "Peacock",
-      "links": [
-        {
-          "label": "TOD (beIN Sports)",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.tod.tv/ar/sports"
-        },
-        {
-          "label": "beIN Sports MENA",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.beinsports.com/ar-mena"
-        },
-        {
-          "label": "Peacock TV",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://www.peacocktv.com/sports/premier-league"
+          "url": "https://shahid.mbc.net/ar/sports"
         }
       ]
     }
