@@ -1,33 +1,33 @@
 {
-  "updated_at_cairo": "2027-01-01 18:30",
+  "updated_at_cairo": "2027-01-02 00:38",
   "matches": [
     {
-      "id": "401900840",
-      "league": "الدوري السعودي",
-      "home_team": "Al Nassr",
-      "away_team": "Al Hilal",
+      "id": "401875057",
+      "league": "الدوري الإيطالي",
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
       "score": "vs",
-      "time_cairo": "18:30",
+      "time_cairo": "13:30",
       "status": "upcoming",
-      "channel": "Shahid Sports",
+      "channel": "Paramount+",
       "links": [
         {
-          "label": "Shahid Sports",
+          "label": "STARZPLAY Sports",
           "quality": "رسمي",
           "type": "official",
-          "url": "https://shahid.mbc.net/ar/sports"
+          "url": "https://www.starzplay.com/en/sports"
         }
       ]
     },
     {
-      "id": "401879182",
+      "id": "401878728",
       "league": "الدوري الإنجليزي",
-      "home_team": "Leeds",
-      "away_team": "Everton",
+      "home_team": "Brighton",
+      "away_team": "Man Utd",
       "score": "vs",
-      "time_cairo": "22:00",
+      "time_cairo": "14:30",
       "status": "upcoming",
-      "channel": "USA Net / Universo",
+      "channel": "USA Net / Tele",
       "links": [
         {
           "label": "TOD (beIN Sports)",
@@ -44,13 +44,37 @@
       ]
     },
     {
-      "id": "401900845",
+      "id": "401882750",
+      "league": "الدوري الإسباني",
+      "home_team": "Rayo",
+      "away_team": "Atlético",
+      "score": "vs",
+      "time_cairo": "15:00",
+      "status": "upcoming",
+      "channel": "ESPN Deportes / ESPN+",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
+    },
+    {
+      "id": "401900841",
       "league": "الدوري السعودي",
-      "home_team": "Abha",
-      "away_team": "Al Fateh",
-      "score": "2 - 0",
-      "time_cairo": "14:50",
-      "status": "finished",
+      "home_team": "Al Faisaly",
+      "away_team": "Al Riyadh",
+      "score": "vs",
+      "time_cairo": "15:30",
+      "status": "upcoming",
       "channel": "Shahid Sports",
       "links": [
         {
@@ -62,13 +86,49 @@
       ]
     },
     {
-      "id": "401900838",
-      "league": "الدوري السعودي",
-      "home_team": "Neom SC",
-      "away_team": "Al Ahli",
-      "score": "2 - 2",
+      "id": "401875014",
+      "league": "الدوري الإيطالي",
+      "home_team": "Fiorentina",
+      "away_team": "Lazio",
+      "score": "vs",
       "time_cairo": "16:00",
-      "status": "finished",
+      "status": "upcoming",
+      "channel": "Paramount+",
+      "links": [
+        {
+          "label": "STARZPLAY Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.starzplay.com/en/sports"
+        }
+      ]
+    },
+    {
+      "id": "401875042",
+      "league": "الدوري الإيطالي",
+      "home_team": "Torino",
+      "away_team": "Venezia",
+      "score": "vs",
+      "time_cairo": "16:00",
+      "status": "upcoming",
+      "channel": "Paramount+",
+      "links": [
+        {
+          "label": "STARZPLAY Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.starzplay.com/en/sports"
+        }
+      ]
+    },
+    {
+      "id": "401900438",
+      "league": "الدوري السعودي",
+      "home_team": "Al Diriyah",
+      "away_team": "Al Shabab",
+      "score": "vs",
+      "time_cairo": "16:55",
+      "status": "upcoming",
       "channel": "Shahid Sports",
       "links": [
         {
@@ -76,6 +136,306 @@
           "quality": "رسمي",
           "type": "official",
           "url": "https://shahid.mbc.net/ar/sports"
+        }
+      ]
+    },
+    {
+      "id": "401879185",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Arsenal",
+      "away_team": "Ipswich",
+      "score": "vs",
+      "time_cairo": "17:00",
+      "status": "upcoming",
+      "channel": "Peacock",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "401879184",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Brentford",
+      "away_team": "C Palace",
+      "score": "vs",
+      "time_cairo": "17:00",
+      "status": "upcoming",
+      "channel": "Peacock",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "401879181",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Liverpool",
+      "away_team": "Coventry",
+      "score": "vs",
+      "time_cairo": "17:00",
+      "status": "upcoming",
+      "channel": "USA Net / Tele",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
+    },
+    {
+      "id": "401879179",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Nottm Forest",
+      "away_team": "Fulham",
+      "score": "vs",
+      "time_cairo": "17:00",
+      "status": "upcoming",
+      "channel": "Peacock",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "401879178",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Sunderland",
+      "away_team": "Hull",
+      "score": "vs",
+      "time_cairo": "17:00",
+      "status": "upcoming",
+      "channel": "Peacock",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "401882753",
+      "league": "الدوري الإسباني",
+      "home_team": "Levante",
+      "away_team": "Valencia",
+      "score": "vs",
+      "time_cairo": "17:15",
+      "status": "upcoming",
+      "channel": "ESPN Deportes / ESPN+",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
+    },
+    {
+      "id": "401900839",
+      "league": "الدوري السعودي",
+      "home_team": "Al Qadsiah",
+      "away_team": "Al Khaleej",
+      "score": "vs",
+      "time_cairo": "18:30",
+      "status": "upcoming",
+      "channel": "Shahid Sports",
+      "links": [
+        {
+          "label": "Shahid Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://shahid.mbc.net/ar/sports"
+        }
+      ]
+    },
+    {
+      "id": "401875076",
+      "league": "الدوري الإيطالي",
+      "home_team": "AS Roma",
+      "away_team": "Frosinone",
+      "score": "vs",
+      "time_cairo": "19:00",
+      "status": "upcoming",
+      "channel": "Paramount+",
+      "links": [
+        {
+          "label": "STARZPLAY Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.starzplay.com/en/sports"
+        }
+      ]
+    },
+    {
+      "id": "401878729",
+      "league": "الدوري الإنجليزي",
+      "home_team": "Bournemouth",
+      "away_team": "Aston Villa",
+      "score": "vs",
+      "time_cairo": "19:30",
+      "status": "upcoming",
+      "channel": "NBC / Peacock",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        },
+        {
+          "label": "Peacock TV",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.peacocktv.com/sports/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "401882748",
+      "league": "الدوري الإسباني",
+      "home_team": "Real Sociedad",
+      "away_team": "Osasuna",
+      "score": "vs",
+      "time_cairo": "19:30",
+      "status": "upcoming",
+      "channel": "ESPN+",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
+    },
+    {
+      "id": "401874986",
+      "league": "الدوري الإيطالي",
+      "home_team": "Monza",
+      "away_team": "Milan",
+      "score": "vs",
+      "time_cairo": "21:45",
+      "status": "upcoming",
+      "channel": "Paramount+",
+      "links": [
+        {
+          "label": "STARZPLAY Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.starzplay.com/en/sports"
+        }
+      ]
+    },
+    {
+      "id": "401882754",
+      "league": "الدوري الإسباني",
+      "home_team": "Espanyol",
+      "away_team": "Barcelona",
+      "score": "vs",
+      "time_cairo": "22:00",
+      "status": "upcoming",
+      "channel": "ESPN Deportes / ESPN+",
+      "links": [
+        {
+          "label": "TOD (beIN Sports)",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.tod.tv/ar/sports"
+        },
+        {
+          "label": "beIN Sports MENA",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://www.beinsports.com/ar-mena"
         }
       ]
     }
