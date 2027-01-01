@@ -1,42 +1,6 @@
 {
-  "updated_at_cairo": "2027-01-01 09:30",
+  "updated_at_cairo": "2027-01-01 18:30",
   "matches": [
-    {
-      "id": "401900845",
-      "league": "الدوري السعودي",
-      "home_team": "Abha",
-      "away_team": "Al Fateh",
-      "score": "vs",
-      "time_cairo": "14:50",
-      "status": "upcoming",
-      "channel": "Shahid Sports",
-      "links": [
-        {
-          "label": "Shahid Sports",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://shahid.mbc.net/ar/sports"
-        }
-      ]
-    },
-    {
-      "id": "401900838",
-      "league": "الدوري السعودي",
-      "home_team": "Neom SC",
-      "away_team": "Al Ahli",
-      "score": "vs",
-      "time_cairo": "16:00",
-      "status": "upcoming",
-      "channel": "Shahid Sports",
-      "links": [
-        {
-          "label": "Shahid Sports",
-          "quality": "رسمي",
-          "type": "official",
-          "url": "https://shahid.mbc.net/ar/sports"
-        }
-      ]
-    },
     {
       "id": "401900840",
       "league": "الدوري السعودي",
@@ -76,6 +40,42 @@
           "quality": "رسمي",
           "type": "official",
           "url": "https://www.beinsports.com/ar-mena"
+        }
+      ]
+    },
+    {
+      "id": "401900845",
+      "league": "الدوري السعودي",
+      "home_team": "Abha",
+      "away_team": "Al Fateh",
+      "score": "2 - 0",
+      "time_cairo": "14:50",
+      "status": "finished",
+      "channel": "Shahid Sports",
+      "links": [
+        {
+          "label": "Shahid Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://shahid.mbc.net/ar/sports"
+        }
+      ]
+    },
+    {
+      "id": "401900838",
+      "league": "الدوري السعودي",
+      "home_team": "Neom SC",
+      "away_team": "Al Ahli",
+      "score": "2 - 2",
+      "time_cairo": "16:00",
+      "status": "finished",
+      "channel": "Shahid Sports",
+      "links": [
+        {
+          "label": "Shahid Sports",
+          "quality": "رسمي",
+          "type": "official",
+          "url": "https://shahid.mbc.net/ar/sports"
         }
       ]
     }
